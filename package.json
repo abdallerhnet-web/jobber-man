@@ -1,0 +1,14 @@
+{
+  "name": "jobber-man",
+  "version": "1.0.0",
+  "description": "rep24 Watcher Agent",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.3",
+    "ethers": "^5.7.2",
+    "express": "^4.18.2"
+  }
+}
